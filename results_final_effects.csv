@@ -1,0 +1,17 @@
+grup,sursa,metrica,delta,ci95
+Backfill / BestEffort,Sim ideal,wait_p1,-3.096000000000002,0.0
+Backfill / BestEffort,Sim+overhead (default),wait_p1,-7.1179999999999986,0.0
+Backfill / BestEffort,K8s default,wait_p1,-4.646666666666667,1.361257146345898
+Backfill / BestEffort,Sim+overhead (Kueue),wait_p1,-7.121599999999997,0.0
+Backfill / BestEffort,Kueue BestEffort,wait_p1,-16.553333333333335,6.808733650110307
+Backfill / BestEffort,Sim ideal,wait_p5,9.322499999999998,0.0
+Backfill / BestEffort,Sim+overhead (default),wait_p5,1.2174999999999994,0.0
+Backfill / BestEffort,K8s default,wait_p5,-0.5833333333333334,0.7786461835419504
+Backfill / BestEffort,Sim+overhead (Kueue),wait_p5,1.2399999999999984,0.0
+Backfill / BestEffort,Kueue BestEffort,wait_p5,-3.106666666666667,2.3610799705807897
+Strict,Sim ideal,wait_p1,-7.701999999999998,0.0
+Strict,Sim+overhead (Kueue),wait_p1,-8.893599999999994,0.0
+Strict,Kueue Strict,wait_p1,-17.630000000000003,3.9534556492432467
+Strict,Sim ideal,wait_p5,24.437499999999996,0.0
+Strict,Sim+overhead (Kueue),wait_p5,27.985500000000002,0.0
+Strict,Kueue Strict,wait_p5,39.31666666666666,26.9536079207771

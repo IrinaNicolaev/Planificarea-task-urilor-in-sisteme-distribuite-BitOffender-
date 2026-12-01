@@ -1,0 +1,156 @@
+
+===== rep 1/3 | kueue_priority_best | 12:07:36 =====
+
+[Rularea 1] Kueue-Priority-BestEffortFIFO | capacitate: 4.00 CPU, 4096 MiB
+Toate cele 25 Job-uri au fost create; aștept finalizarea...
+
+               algorithm |                 makespan |         avg_waiting_time |      avg_turnaround_time |   deadline_miss_rate_pct |                  wait_p1 |                  wait_p5
+Kueue-Priority-BestEffortFIFO |                    101.1 |                    20.04 |                    27.61 |                     52.0 |                     3.67 |                      7.0
+Salvat: kueue_priority_best_r1.csv, k8s_tasks_kueue_priority_lq-best-effort_r1.csv
+[sar] final_runs/k8s_fifo_r1.csv există deja
+
+===== rep 1/3 | kueue_priority_strict | 12:09:46 =====
+
+[Rularea 1] Kueue-Priority-StrictFIFO | capacitate: 4.00 CPU, 4096 MiB
+Toate cele 25 Job-uri au fost create; aștept finalizarea...
+
+               algorithm |                 makespan |         avg_waiting_time |      avg_turnaround_time |   deadline_miss_rate_pct |                  wait_p1 |                  wait_p5
+Kueue-Priority-StrictFIFO |                   104.24 |                    24.15 |                    31.72 |                     60.0 |                     5.25 |                    51.82
+Salvat: kueue_priority_strict_r1.csv, k8s_tasks_kueue_priority_lq-strict_r1.csv
+
+===== rep 1/3 | kueue_fifo_strict | 12:11:58 =====
+
+[Rularea 1] Kueue-FIFO-StrictFIFO | capacitate: 4.00 CPU, 4096 MiB
+Toate cele 25 Job-uri au fost create; aștept finalizarea...
+
+               algorithm |                 makespan |         avg_waiting_time |      avg_turnaround_time |   deadline_miss_rate_pct |                  wait_p1 |                  wait_p5
+   Kueue-FIFO-StrictFIFO |                    97.95 |                    21.31 |                    28.88 |                     76.0 |                    21.46 |                    17.39
+Salvat: kueue_fifo_strict_r1.csv, k8s_tasks_kueue_fifo_lq-strict_r1.csv
+
+===== rep 1/3 | k8s_priority | 12:14:03 =====
+
+[Rularea 1] K8s-Priority | capacitate: 4.00 CPU, 4097 MiB
+Toate cele 25 Job-uri au fost create; aștept finalizarea...
+
+               algorithm |                 makespan |         avg_waiting_time |      avg_turnaround_time |   deadline_miss_rate_pct |                  wait_p1 |                  wait_p5
+            K8s-Priority |                    87.98 |                    14.75 |                    22.32 |                     36.0 |                    11.52 |                     4.83
+Salvat: k8s_priority_r1.csv, k8s_tasks_k8s-scheduler_priority_default_r1.csv
+
+===== rep 1/3 | kueue_fifo_best | 12:16:01 =====
+
+[Rularea 1] Kueue-FIFO-BestEffortFIFO | capacitate: 4.00 CPU, 4096 MiB
+Toate cele 25 Job-uri au fost create; aștept finalizarea...
+
+               algorithm |                 makespan |         avg_waiting_time |      avg_turnaround_time |   deadline_miss_rate_pct |                  wait_p1 |                  wait_p5
+Kueue-FIFO-BestEffortFIFO |                    95.45 |                    16.89 |                    24.46 |                     60.0 |                    23.06 |                     9.91
+Salvat: kueue_fifo_best_r1.csv, k8s_tasks_kueue_fifo_lq-best-effort_r1.csv
+
+===== rep 2/3 | kueue_fifo_best | 12:18:04 =====
+
+[Rularea 1] Kueue-FIFO-BestEffortFIFO | capacitate: 4.00 CPU, 4096 MiB
+Toate cele 25 Job-uri au fost create; aștept finalizarea...
+
+               algorithm |                 makespan |         avg_waiting_time |      avg_turnaround_time |   deadline_miss_rate_pct |                  wait_p1 |                  wait_p5
+Kueue-FIFO-BestEffortFIFO |                   104.36 |                    16.66 |                    24.23 |                     48.0 |                    18.73 |                    12.31
+Salvat: kueue_fifo_best_r2.csv, k8s_tasks_kueue_fifo_lq-best-effort_r1.csv
+
+===== rep 2/3 | kueue_fifo_strict | 12:20:16 =====
+
+[Rularea 1] Kueue-FIFO-StrictFIFO | capacitate: 4.00 CPU, 4096 MiB
+Toate cele 25 Job-uri au fost create; aștept finalizarea...
+
+               algorithm |                 makespan |         avg_waiting_time |      avg_turnaround_time |   deadline_miss_rate_pct |                  wait_p1 |                  wait_p5
+   Kueue-FIFO-StrictFIFO |                    97.81 |                    21.21 |                    28.78 |                     76.0 |                    22.53 |                    19.46
+Salvat: kueue_fifo_strict_r2.csv, k8s_tasks_kueue_fifo_lq-strict_r1.csv
+
+===== rep 2/3 | k8s_priority | 12:22:22 =====
+
+[Rularea 1] K8s-Priority | capacitate: 4.00 CPU, 4097 MiB
+Toate cele 25 Job-uri au fost create; aștept finalizarea...
+
+               algorithm |                 makespan |         avg_waiting_time |      avg_turnaround_time |   deadline_miss_rate_pct |                  wait_p1 |                  wait_p5
+            K8s-Priority |                    87.93 |                    14.72 |                    22.29 |                     36.0 |                     11.5 |                     4.79
+Salvat: k8s_priority_r2.csv, k8s_tasks_k8s-scheduler_priority_default_r1.csv
+
+===== rep 2/3 | kueue_priority_strict | 12:24:20 =====
+
+[Rularea 1] Kueue-Priority-StrictFIFO | capacitate: 4.00 CPU, 4096 MiB
+Toate cele 25 Job-uri au fost create; aștept finalizarea...
+
+               algorithm |                 makespan |         avg_waiting_time |      avg_turnaround_time |   deadline_miss_rate_pct |                  wait_p1 |                  wait_p5
+Kueue-Priority-StrictFIFO |                   102.09 |                    24.01 |                    31.58 |                     60.0 |                      5.2 |                    51.23
+Salvat: kueue_priority_strict_r2.csv, k8s_tasks_kueue_priority_lq-strict_r1.csv
+
+===== rep 2/3 | kueue_priority_best | 12:26:30 =====
+
+[Rularea 1] Kueue-Priority-BestEffortFIFO | capacitate: 4.00 CPU, 4096 MiB
+Toate cele 25 Job-uri au fost create; aștept finalizarea...
+
+               algorithm |                 makespan |         avg_waiting_time |      avg_turnaround_time |   deadline_miss_rate_pct |                  wait_p1 |                  wait_p5
+Kueue-Priority-BestEffortFIFO |                    98.01 |                    18.87 |                    26.44 |                     48.0 |                     2.38 |                     8.17
+Salvat: kueue_priority_best_r2.csv, k8s_tasks_kueue_priority_lq-best-effort_r1.csv
+
+===== rep 2/3 | k8s_fifo | 12:28:35 =====
+
+[Rularea 1] K8s-FIFO | capacitate: 4.00 CPU, 4097 MiB
+Toate cele 25 Job-uri au fost create; aștept finalizarea...
+
+               algorithm |                 makespan |         avg_waiting_time |      avg_turnaround_time |   deadline_miss_rate_pct |                  wait_p1 |                  wait_p5
+                K8s-FIFO |                    87.34 |                    13.62 |                    21.19 |                     36.0 |                    16.01 |                     5.09
+Salvat: k8s_fifo_r2.csv, k8s_tasks_k8s-scheduler_fifo_default_r1.csv
+
+===== rep 3/3 | kueue_fifo_best | 12:30:30 =====
+
+[Rularea 1] Kueue-FIFO-BestEffortFIFO | capacitate: 4.00 CPU, 4096 MiB
+Toate cele 25 Job-uri au fost create; aștept finalizarea...
+
+               algorithm |                 makespan |         avg_waiting_time |      avg_turnaround_time |   deadline_miss_rate_pct |                  wait_p1 |                  wait_p5
+Kueue-FIFO-BestEffortFIFO |                   106.68 |                    17.89 |                    25.46 |                     60.0 |                    16.28 |                    10.11
+Salvat: kueue_fifo_best_r3.csv, k8s_tasks_kueue_fifo_lq-best-effort_r1.csv
+
+===== rep 3/3 | kueue_priority_strict | 12:32:45 =====
+
+[Rularea 1] Kueue-Priority-StrictFIFO | capacitate: 4.00 CPU, 4096 MiB
+Toate cele 25 Job-uri au fost create; aștept finalizarea...
+
+               algorithm |                 makespan |         avg_waiting_time |      avg_turnaround_time |   deadline_miss_rate_pct |                  wait_p1 |                  wait_p5
+Kueue-Priority-StrictFIFO |                   106.48 |                    24.24 |                    31.81 |                     64.0 |                     3.88 |                    69.37
+Salvat: kueue_priority_strict_r3.csv, k8s_tasks_kueue_priority_lq-strict_r1.csv
+
+===== rep 3/3 | kueue_fifo_strict | 12:35:01 =====
+
+[Rularea 1] Kueue-FIFO-StrictFIFO | capacitate: 4.00 CPU, 4096 MiB
+Toate cele 25 Job-uri au fost create; aștept finalizarea...
+
+               algorithm |                 makespan |         avg_waiting_time |      avg_turnaround_time |   deadline_miss_rate_pct |                  wait_p1 |                  wait_p5
+   Kueue-FIFO-StrictFIFO |                   101.92 |                    22.27 |                    29.84 |                     76.0 |                    23.23 |                    17.62
+Salvat: kueue_fifo_strict_r3.csv, k8s_tasks_kueue_fifo_lq-strict_r1.csv
+
+===== rep 3/3 | k8s_fifo | 12:37:11 =====
+
+[Rularea 1] K8s-FIFO | capacitate: 4.00 CPU, 4097 MiB
+Toate cele 25 Job-uri au fost create; aștept finalizarea...
+
+               algorithm |                 makespan |         avg_waiting_time |      avg_turnaround_time |   deadline_miss_rate_pct |                  wait_p1 |                  wait_p5
+                K8s-FIFO |                    91.94 |                    15.02 |                    22.59 |                     40.0 |                    16.79 |                     7.06
+Salvat: k8s_fifo_r3.csv, k8s_tasks_k8s-scheduler_fifo_default_r1.csv
+
+===== rep 3/3 | k8s_priority | 12:39:13 =====
+
+[Rularea 1] K8s-Priority | capacitate: 4.00 CPU, 4097 MiB
+Toate cele 25 Job-uri au fost create; aștept finalizarea...
+
+               algorithm |                 makespan |         avg_waiting_time |      avg_turnaround_time |   deadline_miss_rate_pct |                  wait_p1 |                  wait_p5
+            K8s-Priority |                    87.32 |                    15.04 |                    22.61 |                     40.0 |                    11.54 |                     6.14
+Salvat: k8s_priority_r3.csv, k8s_tasks_k8s-scheduler_priority_default_r1.csv
+
+===== rep 3/3 | kueue_priority_best | 12:41:10 =====
+
+[Rularea 1] Kueue-Priority-BestEffortFIFO | capacitate: 4.00 CPU, 4096 MiB
+Toate cele 25 Job-uri au fost create; aștept finalizarea...
+
+               algorithm |                 makespan |         avg_waiting_time |      avg_turnaround_time |   deadline_miss_rate_pct |                  wait_p1 |                  wait_p5
+Kueue-Priority-BestEffortFIFO |                    96.91 |                    18.79 |                    26.36 |                     48.0 |                     2.36 |                     7.84
+Salvat: kueue_priority_best_r3.csv, k8s_tasks_kueue_priority_lq-best-effort_r1.csv
+
+Gata.

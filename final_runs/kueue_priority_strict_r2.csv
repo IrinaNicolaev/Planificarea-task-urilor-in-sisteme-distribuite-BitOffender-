@@ -1,0 +1,2 @@
+run_idx,backend,queue,algorithm,strict_order,quantum,n_tasks,total_cpu,total_mem,makespan,avg_waiting_time,avg_turnaround_time,deadline_miss_rate_pct,throughput,avg_cpu_util_pct,avg_mem_util_pct,wait_p1,wait_p2,wait_p3,wait_p4,wait_p5
+1,kueue,lq-strict,Kueue-Priority-StrictFIFO,,0.0,25,4.0,4096.0,102.09,24.01,31.58,60.0,0.2449,56.08,20.87,5.2,4.87,13.87,47.43,51.23
